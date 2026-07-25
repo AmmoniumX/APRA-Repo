@@ -1,6 +1,6 @@
 # Maintainer: Diego Garcia <diego.garcia.cr@gmail.com>
 pkgname=hellocpp-git
-pkgver=r3.f20c29f
+pkgver=r4.780ab3f
 pkgrel=1
 pkgdesc="Simple C++ hello world example repo"
 arch=('x86_64')
