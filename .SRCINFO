@@ -1,6 +1,6 @@
 pkgbase = hellocpp-git
 	pkgdesc = Simple C++ hello world example repo
-	pkgver = r2.91f69c3
+	pkgver = r3.f20c29f
 	pkgrel = 1
 	url = https://github.com/AmmoniumX/HelloWorld
 	arch = x86_64
